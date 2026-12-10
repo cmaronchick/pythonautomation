@@ -62,7 +62,9 @@ imageTable = {
     'https://images.jifo.co/21540751_1589235220318.png': '49ers',
     'https://images.jifo.co/21540751_1589235305066.png': 'Cardinals',
     'https://images.jifo.co/21540751_1791999166207.svg': 'Broncos',
-    'https://images.jifo.co/21540751_1759424386799.png': 'Seahawks'
+    'https://images.jifo.co/21540751_1759424386799.png': 'Seahawks',
+    'https://images.jifo.co/21540751_1759424387268.png': 'Buccaneers',
+    'https://images.jifo.co/21540751_1796922568089.png': 'Patriots'
 }
 
 articleTable = [
@@ -140,7 +142,11 @@ def fetch_usatoday_data(weeknum, url, make_driver):
                         winningTeam = spans[0].text.strip()
                         score = spans[1].text
                         winningScore = score[:score.find("-")].strip()
+                        if winningScore.find("*") > -1:
+                            winningScore = winningScore[1:]
                         losingScore = score[score.rfind("-")+1:].strip()
+                        if losingScore.find("*") > -1:
+                            losingScore = losingScore[:len(losingScore)-1]
                         if winningTeam == awayTeam:
                             losingTeam = homeTeam
                         else:

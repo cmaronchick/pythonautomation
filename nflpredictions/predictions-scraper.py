@@ -47,7 +47,7 @@ def make_driver() -> webdriver.Chrome:
 #https://www.cbssports.com/writers/jared-dubin/6/
 
 ts = {
-    'url': 'https://www.cbssports.com/nfl/news/nfl-week-9-picks-best-bets-bears-surge-vikings-lose/',
+    'url': 'https://www.cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026/',
     'name': 'TylerSullivan',
     'searchTerm': 'Projected',
     'searchTag': 'strong',
@@ -56,7 +56,7 @@ ts = {
     # https://www.cbssports.com/writers/tyler-sullivan/
 }
 pp = {
-    'url': 'https://www.cbssports.com/nfl/news/priscos-week-9-nfl-expert-picks-jaguars-roll-over-lamar-jackson-less-ravens-cowboys-rebound/',
+    'url': 'https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/',
     'name': 'PetePrisco',
     'searchTerm': 'Pick:',
     'searchTag': 'strong',
@@ -66,7 +66,7 @@ pp = {
 }
 
 breech = {
-    'url': 'https://www.cbssports.com/nfl/news/nfl-week-9-picks-score-predictions-packers-patriots/',
+    'url': 'https://www.cbssports.com/nfl/news/nfl-week-14-picks-score-predictions-packers-bills-vikings-pats-49ers/',
     'name': 'JohnBreech',
     'searchTerm': 'PICK:',
     'searchTag': 'strong',
@@ -83,7 +83,7 @@ foxsports = {
 }
 
 azc = {
-    'url': 'https://www.azcentral.com/story/sports/nfl/2026/11/02/nfl-week-9-picks-predictions-score-projections-2026-season/90795936007/',
+    'url': 'https://www.azcentral.com/story/sports/nfl/2026/11/30/nfl-week-13-picks-predictions-projections-game-scores/90796295007/',
     'name': 'Jeremy Cluff', # Jenna Ortiz', # 
     'searchTerm': 'Prediction', # cluff: 'Prediction:'
     'searchTag': 'strong',
@@ -106,12 +106,12 @@ pfn = {
 }
 
 sz = {
-    'url': 'https://nflspinzone.com/2026-nfl-picks-and-score-predictions-for-every-game-in-week-9/',
+    'url': 'https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-14-01m99x7nyeq4',
     'name': 'NFL Spinzone',
     'searchTerm': 'Prediction:',
     'searchTag': 'strong',
     'separator': ', ',
-    'gamesLimit': 11
+    'gamesLimit': 14
     #   https://www.bing.com/search?FORM=U523DF&PC=U523&q=spinzone+2026+week+2&PC=U316&FORM=CHROMN
 }
 
@@ -133,7 +133,7 @@ bleacher = {
 }
 
 bender = {
-    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-week-9/9476f08ddd08fde680e79351',
+    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-week-14/3892fc82a371959ab2d264b6',
     'name': 'BillBender',
     'searchTerm': 'Pick:',
     'searchTag': 'strong',
@@ -142,7 +142,7 @@ bender = {
 }
 
 iyer = {
-    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-9/c376e8dbc38dc3df13eb0581'
+    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-14/90cf10bee60400a437bf0be4'
     # https://www.sportingnews.com/us/author/vinnie-iyer
 }
 
@@ -161,20 +161,21 @@ sportsnaut = {
 }
 
 copilot = {
-    'url': 'https://www.usatoday.com/story/sports/nfl/2026/11/05/nfl-picks-predictions-week-9-ai-2026/92591123007/', # https://www.usatoday.com/staff/75156654007/jacob-camenker/
+    'url': 'https://www.usatoday.com/story/sports/nfl/2026/12/10/nfl-picks-predictions-week-14-ai-2026/93158657007/', 
     'name': 'Copilot',
     'searchXPath': "//h3[@class='gnt_ar_b_h3']", #gnt_ar_b_h3
     'separator': ', '
-
+# https://www.usatoday.com/staff/75156654007/jacob-camenker/
 }
 
 usatoday = {
-    'url': 'https://e.infogram.com/768ba76a-b830-4bcf-aff4-002dfaa7b867?src=embed#async_embed' #hhttps://e.infogram.com/768ba76a-b830-4bcf-aff4-002dfaa7b867?src=embed#async_embedttps://e.infogram.com/ad6b49fa-d4a5-4787-b6ae-9e8592ca802a?src=embed#async_embed'
-    # https://www.usatoday.com/sports/nfl/ https://www.usatoday.com/staff/2646715001/nate-davis/
+    'url': 'https://e.infogram.com/c5c90131-9a2e-4e1f-b1e8-abb35d901dee?src=embed&src=404#async_embed' #hhttps://e.infogram.com/768ba76a-b830-4bcf-aff4-002dfaa7b867?src=embed#async_embedttps://e.infogram.com/ad6b49fa-d4a5-4787-b6ae-9e8592ca802a?src=embed#async_embed'
+    # https://www.usatoday.com/sports/nfl/ 
+    # https://www.usatoday.com/staff/2646715001/nate-davis/
 }
 
 espn = {
-    'url': 'https://www.espn.com/nfl/story/_/id/50381724/week-9-picks-predictions-schedule-fantasy-odds-2026'
+    'url': 'https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026'
     # https://www.espn.com/nfl/
 }
 
@@ -194,10 +195,11 @@ clutchpoints = {
 }
 
 rotowire = {
-    'url': 'https://www.rotowire.com/football/article/beating-the-book-145404', # https://www.rotowire.com/football/column/beating-the-book-20
+    'url': 'https://www.rotowire.com/football/article/nfl-week-14-picks-against-the-spread-score-predictions-150796', 
     'name': 'NickWhalen',
     'searchTerm': 'The pick:',
     'separator': ' - '
+    # https://www.rotowire.com/football/column/beating-the-book-20
 }
 
 rotowire2 = {
@@ -220,6 +222,13 @@ rotoballer = {
     #https://www.rotoballer.com/author/jnice323
 }
 
+pft = {
+    'url': 'https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks',
+    'name': 'PFT',
+    'separator': ', ',
+    'searchXPath': "//p[(normalize-space(.) = normalize-space(b) or normalize-space(.) = normalize-space(strong)) and contains(., ',') and substring(normalize-space(.), string-length(normalize-space(.))) = '.']"
+}
+
 # yardbarker = {
 #     'url': 'https://www.yardbarker.com/nfl/articles/2024_nfl_week_3_expert_picks_predictions_for_every_game/s1_17304_40918862',
 #     'name': 'YardBarker',
@@ -228,7 +237,7 @@ rotoballer = {
 #     'separator': ', '
 # }
 
-writersArray = [ts, pp, bender, foxsports, azc,  rotowire2] #, sz, foxsports, azc, pfn, rotoballer, 
+writersArray = [ts, pp, bender, foxsports, azc,  rotowire2, pft] #, sz, foxsports, azc, pfn, rotoballer, 
 request_headers = {'User-Agent': 'Mozilla/5.0'}
 
 errors = []
@@ -376,6 +385,8 @@ try:
                         loserScore = predictionString[secondSpace:]
                         if loserScore.find(" "):
                             loserScore = loserScore.strip()
+                        if loserScore.find(".") > -1:
+                            loserScore = loserScore[:len(loserScore)-1]
                         # print([writer['name'],winner, winnerScore, loser, loserScore])
                     
                         rows.append([writer['name'],winner, int(winnerScore), loser, int(loserScore)])
@@ -415,6 +426,8 @@ try:
                         print('309 secondspace: ', secondSpace)
                         loser = predictionString[separator+len(writer['separator']):secondSpace]
                         loserScore = predictionString[secondSpace:].strip()
+                        if loserScore.find(".") > -1:
+                            loserScore = loserScore[:len(loserScore)-1]
                         # print([writer['name'],winner, winnerScore, loser, loserScore])
                         rows.append([writer['name'],winner, int(winnerScore), loser, int(loserScore)])
                     except KeyboardInterrupt:

@@ -1,0 +1,310 @@
+Source,Winner,Winner Score,Loser,Loser Score,GameID,GameIDInt,Away Code,Away Short Name,Away Full Name,Home Code,Home Short Name,Home Full Name,AwayScore,HomeScore,Spread,Total
+TylerSullivan,Cowboys,30,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,30,-7.5,54.5
+TylerSullivan,Jets,24,Chargers,20,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,24,20,-3,41.5
+TylerSullivan,Jaguars,33,Giants,21,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,33,21,6,46.5
+TylerSullivan,Broncos,27,Raiders,16,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,16,27,-10,40
+TylerSullivan,Bears,30,Saints,21,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,21,30,-11.5,48
+TylerSullivan,Texans,30,Colts,17,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,17,30,-12.5,44
+TylerSullivan,Chiefs,30,Cardinals,14,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,30,-15.5,40.5
+TylerSullivan,Panthers,24,Ravens,21,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,21,24,-2.5,43
+TylerSullivan,Bills,34,Dolphins,16,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,16,34,-16,44.5
+TylerSullivan,Steelers,21,Eagles,20,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,21,20,5,37.5
+TylerSullivan,Lions,30,Buccaneers,20,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,20,30,-6,45
+TylerSullivan,Vikings,23,49ers,21,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,23,21,-3,46
+TylerSullivan,Bengals,33,Commanders,21,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,33,21,6.5,54
+PetePrisco,Texans,30,Colts,27,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,27,30,-12.5,44
+PetePrisco,Bills,31,Dolphins,19,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,19,31,-16,44.5
+PetePrisco,Bears,24,Saints,16,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,16,24,-11.5,48
+PetePrisco,Cowboys,37,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,37,-7.5,54.5
+PetePrisco,Lions,22,Bucs,17,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,17,22,-6,45
+PetePrisco,Chiefs,33,Cardinals,14,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,33,-15.5,40.5
+PetePrisco,Steelers,26,Eagles,13,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,26,13,5,37.5
+PetePrisco,Panthers,23,Ravens,22,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,22,23,-2.5,43
+PetePrisco,Chargers,28,Jets,24,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,24,28,-3,41.5
+PetePrisco,Broncos,31,Raiders,14,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,14,31,-10,40
+PetePrisco,Jaguars,26,Giants,17,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,26,17,6,46.5
+PetePrisco,49ers,23,Vikings,16,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,16,23,-3,46
+PetePrisco,Bengals,34,Commanders,30,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,34,30,6.5,54
+BillBender,Texans,25,Colts,17,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,17,25,-12.5,44
+BillBender,Bills,30,Dolphins,15,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,15,30,-16,44.5
+BillBender,Bears,28,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,28,-11.5,48
+BillBender,Cowboys,34,Titans,20,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,20,34,-7.5,54.5
+BillBender,Lions,28,Buccaneers,25,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,25,28,-6,45
+BillBender,Chiefs,31,Cardinals,13,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,13,31,-15.5,40.5
+BillBender,Steelers,26,Eagles,18,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,26,18,5,37.5
+BillBender,Ravens,24,Panthers,21,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,24,21,-2.5,43
+BillBender,Chargers,22,Jets,17,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,22,-3,41.5
+BillBender,Broncos,29,Raiders,20,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,20,29,-10,40
+BillBender,Jaguars,28,Giants,23,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,28,23,6,46.5
+BillBender,49ers,24,Vikings,20,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,20,24,-3,46
+BillBender,Bengals,30,Commanders,22,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,30,22,6.5,54
+Jeremy Cluff,Texans,27,Colts,17,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,17,27,-12.5,44
+Jeremy Cluff,Bills,31,Dolphins,14,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,14,31,-16,44.5
+Jeremy Cluff,Ravens,24,Panthers,21,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,24,21,-2.5,43
+Jeremy Cluff,Bears,30,Saints,20,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,30,-11.5,48
+Jeremy Cluff,Cowboys,33,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,33,-7.5,54.5
+Jeremy Cluff,Lions,24,Buccaneers,20,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,20,24,-6,45
+Jeremy Cluff,Chiefs,27,Cardinals,13,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,13,27,-15.5,40.5
+Jeremy Cluff,Steelers,23,Eagles,16,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,16,5,37.5
+Jeremy Cluff,Chargers,24,Jets,23,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,23,24,-3,41.5
+Jeremy Cluff,Jaguars,27,Giants,21,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,21,6,46.5
+Jeremy Cluff,Broncos,28,Raiders,17,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,17,28,-10,40
+Jeremy Cluff,Vikings,27,49ers,24,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,27,24,-3,46
+Jeremy Cluff,Bengals,34,Commanders,24,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,34,24,6.5,54
+VinnieIyer,Texans,24,Colts,14,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,14,24,-12.5,44
+VinnieIyer,49ers,27,Vikings,24,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,24,27,-3,46
+VinnieIyer,Jaguars,34,Giants,17,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,34,17,6,46.5
+VinnieIyer,Ravens,23,Panthers,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,23,20,-2.5,43
+VinnieIyer,Bills,34,Dolphins,14,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,14,34,-16,44.5
+VinnieIyer,Bears,42,Saints,20,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,42,-11.5,48
+VinnieIyer,Cowboys,34,Titans,27,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,27,34,-7.5,54.5
+VinnieIyer,Lions,27,Buccaneers,20,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,20,27,-6,45
+VinnieIyer,Chiefs,31,Cardinals,13,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,13,31,-15.5,40.5
+VinnieIyer,Steelers,23,Eagles,20,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,20,5,37.5
+VinnieIyer,Chargers,20,Jets,17,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,20,-3,41.5
+VinnieIyer,Broncos,23,Raiders,17,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,17,23,-10,40
+VinnieIyer,Bengals,31,Commanders,20,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,20,6.5,54
+JarrettBell,Colts,23,Texans,20,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,23,20,-12.5,44
+NickBrinkerhoff,Texans,26,Colts,13,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,13,26,-12.5,44
+ChrisBumbaca,Texans,30,Colts,10,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,10,30,-12.5,44
+NateDavis,Texans,31,Colts,17,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,17,31,-12.5,44
+AdamKaufman,Texans,27,Colts,20,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,20,27,-12.5,44
+MikeMiddlehurst-Schwartz,Texans,30,Colts,14,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,14,30,-12.5,44
+JarrettBell,Bills,31,Dolphins,16,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,16,31,-16,44.5
+NickBrinkerhoff,Bills,35,Dolphins,10,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,10,35,-16,44.5
+ChrisBumbaca,Bills,28,Dolphins,17,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,17,28,-16,44.5
+NateDavis,Bills,36,Dolphins,13,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,13,36,-16,44.5
+AdamKaufman,Bills,34,Dolphins,16,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,16,34,-16,44.5
+MikeMiddlehurst-Schwartz,Bills,34,Dolphins,7,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,7,34,-16,44.5
+JarrettBell,Ravens,27,Panthers,24,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,27,24,-2.5,43
+NickBrinkerhoff,Panthers,24,Ravens,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,20,24,-2.5,43
+ChrisBumbaca,Ravens,26,Panthers,23,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,26,23,-2.5,43
+NateDavis,Panthers,27,Ravens,23,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,23,27,-2.5,43
+AdamKaufman,Panthers,23,Ravens,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,20,23,-2.5,43
+MikeMiddlehurst-Schwartz,Panthers,30,Ravens,17,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,17,30,-2.5,43
+JarrettBell,Bears,34,Saints,22,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,22,34,-11.5,48
+NickBrinkerhoff,Bears,34,Saints,16,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,16,34,-11.5,48
+ChrisBumbaca,Bears,34,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,34,-11.5,48
+NateDavis,Bears,33,Saints,20,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,33,-11.5,48
+AdamKaufman,Bears,31,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,31,-11.5,48
+MikeMiddlehurst-Schwartz,Bears,35,Saints,16,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,16,35,-11.5,48
+JarrettBell,Cowboys,30,Titans,24,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,24,30,-7.5,54.5
+NickBrinkerhoff,Titans,27,Cowboys,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,27,23,-7.5,54.5
+ChrisBumbaca,Cowboys,38,Titans,35,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,35,38,-7.5,54.5
+NateDavis,Cowboys,30,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,30,-7.5,54.5
+AdamKaufman,Cowboys,34,Titans,24,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,24,34,-7.5,54.5
+MikeMiddlehurst-Schwartz,Cowboys,30,Titans,28,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,28,30,-7.5,54.5
+JarrettBell,Lions,34,Buccaneers,28,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,28,34,-6,45
+NickBrinkerhoff,Lions,28,Buccaneers,17,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,17,28,-6,45
+ChrisBumbaca,Buccaneers,21,Lions,20,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,21,20,-6,45
+NateDavis,Lions,33,Buccaneers,23,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,23,33,-6,45
+AdamKaufman,Lions,27,Buccaneers,16,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,16,27,-6,45
+MikeMiddlehurst-Schwartz,Lions,27,Buccaneers,19,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,19,27,-6,45
+JarrettBell,Lions,34,Cardinals,16,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,KC,Chiefs,Kansas City Chiefs,16,16,-6,45
+NickBrinkerhoff,Lions,27,Cardinals,7,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,KC,Chiefs,Kansas City Chiefs,7,7,-6,45
+ChrisBumbaca,Lions,31,Cardinals,12,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,KC,Chiefs,Kansas City Chiefs,12,12,-6,45
+NateDavis,Chiefs,31,Cardinals,13,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,13,31,-15.5,40.5
+AdamKaufman,Chiefs,30,Cardinals,10,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,10,30,-15.5,40.5
+MikeMiddlehurst-Schwartz,Chiefs,34,Cardinals,14,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,34,-15.5,40.5
+JarrettBell,Steelers,23,Eagles,17,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,17,5,37.5
+NickBrinkerhoff,Eagles,20,Steelers,14,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,14,20,5,37.5
+ChrisBumbaca,Steelers,28,Eagles,9,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,28,9,5,37.5
+NateDavis,Steelers,27,Eagles,17,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,27,17,5,37.5
+AdamKaufman,Steelers,23,Eagles,19,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,19,5,37.5
+MikeMiddlehurst-Schwartz,Steelers,26,Eagles,16,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,26,16,5,37.5
+JarrettBell,Jets,24,Chargers,23,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,24,23,-3,41.5
+NickBrinkerhoff,Chargers,23,Jets,16,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,16,23,-3,41.5
+ChrisBumbaca,Jets,27,Chargers,24,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,27,24,-3,41.5
+NateDavis,Chargers,24,Jets,20,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,20,24,-3,41.5
+AdamKaufman,Chargers,23,Jets,21,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,21,23,-3,41.5
+MikeMiddlehurst-Schwartz,Chargers,27,Jets,20,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,20,27,-3,41.5
+JarrettBell,Jaguars,27,Giants,24,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,24,6,46.5
+NickBrinkerhoff,Jaguars,27,Giants,20,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,20,6,46.5
+ChrisBumbaca,Jaguars,27,Giants,20,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,20,6,46.5
+NateDavis,Jaguars,27,Giants,23,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,23,6,46.5
+AdamKaufman,Jaguars,27,Giants,20,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,20,6,46.5
+MikeMiddlehurst-Schwartz,Jaguars,24,Giants,16,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,24,16,6,46.5
+JarrettBell,Broncos,27,Raiders,23,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,23,27,-10,40
+NickBrinkerhoff,Broncos,24,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,24,-10,40
+ChrisBumbaca,Broncos,24,Raiders,17,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,17,24,-10,40
+NateDavis,Broncos,27,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,27,-10,40
+AdamKaufman,Broncos,28,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,28,-10,40
+MikeMiddlehurst-Schwartz,Broncos,20,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,20,-10,40
+JarrettBell,49ers,20,Vikings,16,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,16,20,-3,46
+NickBrinkerhoff,49ers,26,Vikings,21,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,21,26,-3,46
+ChrisBumbaca,49ers,24,Vikings,22,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,22,24,-3,46
+NateDavis,49ers,24,Vikings,20,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,20,24,-3,46
+AdamKaufman,49ers,24,Vikings,23,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,23,24,-3,46
+MikeMiddlehurst-Schwartz,49ers,27,Vikings,21,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,21,27,-3,46
+JarrettBell,Bengals,34,Commanders,27,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,34,27,6.5,54
+NickBrinkerhoff,Bengals,31,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,23,6.5,54
+ChrisBumbaca,Bengals,31,Commanders,21,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,21,6.5,54
+NateDavis,Bengals,31,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,23,6.5,54
+AdamKaufman,Bengals,31,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,23,6.5,54
+MikeMiddlehurst-Schwartz,Bengals,38,Commanders,20,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,38,20,6.5,54
+Jeremy Bergman NFL,Texans,27,Colts,17,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,17,27,-12.5,44
+Brooke Cersosimo NFL,Texans,33,Colts,16,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,16,33,-12.5,44
+Gennaro Filice NFL,Texans,26,Colts,13,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,13,26,-12.5,44
+Jeremy Bergman NFL,Bills,34,Dolphins,17,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,17,34,-16,44.5
+Brooke Cersosimo NFL,Bills,26,Dolphins,13,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,13,26,-16,44.5
+Gennaro Filice NFL,Bills,28,Dolphins,10,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,10,28,-16,44.5
+Jeremy Bergman NFL,Ravens,23,Panthers,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,23,20,-2.5,43
+Brooke Cersosimo NFL,Ravens,23,Panthers,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,23,20,-2.5,43
+Gennaro Filice NFL,Panthers,24,Ravens,21,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,21,24,-2.5,43
+Jeremy Bergman NFL,Bears,40,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,40,-11.5,48
+Brooke Cersosimo NFL,Bears,42,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,42,-11.5,48
+Gennaro Filice NFL,Bears,30,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,30,-11.5,48
+Jeremy Bergman NFL,Cowboys,31,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,31,-7.5,54.5
+Brooke Cersosimo NFL,Cowboys,30,Titans,24,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,24,30,-7.5,54.5
+Gennaro Filice NFL,Cowboys,35,Titans,28,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,28,35,-7.5,54.5
+Jeremy Bergman NFL,Lions,20,Buccaneers,16,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,16,20,-6,45
+Brooke Cersosimo NFL,Lions,24,Buccaneers,19,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,19,24,-6,45
+Gennaro Filice NFL,Lions,20,Buccaneers,12,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,12,20,-6,45
+Jeremy Bergman NFL,Chiefs,34,Cardinals,13,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,13,34,-15.5,40.5
+Brooke Cersosimo NFL,Chiefs,34,Cardinals,10,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,10,34,-15.5,40.5
+Gennaro Filice NFL,Chiefs,32,Cardinals,10,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,10,32,-15.5,40.5
+Jeremy Bergman NFL,Steelers,14,Eagles,10,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,14,10,5,37.5
+Brooke Cersosimo NFL,Steelers,22,Eagles,14,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,22,14,5,37.5
+Gennaro Filice NFL,Steelers,21,Eagles,16,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,21,16,5,37.5
+Jeremy Bergman NFL,Jets,18,Chargers,16,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,18,16,-3,41.5
+Brooke Cersosimo NFL,Jets,17,Chargers,16,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,16,-3,41.5
+Gennaro Filice NFL,Chargers,23,Jets,17,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,23,-3,41.5
+Jeremy Bergman NFL,Jaguars,27,Giants,17,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,17,6,46.5
+Brooke Cersosimo NFL,Jaguars,27,Giants,16,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,16,6,46.5
+Gennaro Filice NFL,Jaguars,25,Giants,19,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,25,19,6,46.5
+Jeremy Bergman NFL,Broncos,23,Raiders,9,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,9,23,-10,40
+Brooke Cersosimo NFL,Broncos,34,Raiders,17,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,17,34,-10,40
+Gennaro Filice NFL,Broncos,27,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,27,-10,40
+Jeremy Bergman NFL,49ers,17,Vikings,16,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,16,17,-3,46
+Brooke Cersosimo NFL,Vikings,24,49ers,23,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,24,23,-3,46
+Gennaro Filice NFL,49ers,24,Vikings,23,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,23,24,-3,46
+Jeremy Bergman NFL,Bengals,31,Commanders,20,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,20,6.5,54
+Brooke Cersosimo NFL,Bengals,35,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,35,23,6.5,54
+Gennaro Filice NFL,Bengals,33,Commanders,29,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,33,29,6.5,54
+oddsshark,Colts,18,Texans,27,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,18,27,-12.5,44
+oddsshark,Cardinals,14,Chiefs,28,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,28,-15.5,40.5
+oddsshark,Saints,20,Bears,27,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,27,-11.5,48
+oddsshark,Buccaneers,19,Lions,28,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,19,28,-6,45
+oddsshark,Titans,21,Cowboys,31,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,21,31,-7.5,54.5
+oddsshark,Ravens,21,Panthers,25,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,21,25,-2.5,43
+oddsshark,Dolphins,15,Bills,29,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,15,29,-16,44.5
+oddsshark,Steelers,20,Eagles,18,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,20,18,5,37.5
+oddsshark,Jets,21,Chargers,22,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,21,22,-3,41.5
+oddsshark,Jaguars,26,Giants,19,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,26,19,6,46.5
+oddsshark,Raiders,15,Broncos,27,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,15,27,-10,40
+oddsshark,Vikings,21,49ers,25,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,21,25,-3,46
+oddsshark,Bengals,28,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,28,23,6.5,54
+DRatings,Colts,16,Texans,29,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,16,29,-12.5,44
+DRatings,Ravens,19,Panthers,24,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,19,24,-2.5,43
+DRatings,Buccaneers,18,Lions,30,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,18,30,-6,45
+DRatings,Saints,18,Bears,31,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,18,31,-11.5,48
+DRatings,Cardinals,10,Chiefs,32,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,10,32,-15.5,40.5
+DRatings,Titans,18,Cowboys,33,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,18,33,-7.5,54.5
+DRatings,Dolphins,10,Bills,35,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,10,35,-16,44.5
+DRatings,Steelers,22,Eagles,17,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,22,17,5,37.5
+DRatings,Jets,0,Chargers,3,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,0,3,-3,41.5
+DRatings,Jaguars,31,Giants,15,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,31,15,6,46.5
+DRatings,Raiders,14,Broncos,30,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,14,30,-10,40
+DRatings,Vikings,21,49ers,24,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,21,24,-3,46
+DRatings,Bengals,35,Commanders,18,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,35,18,6.5,54
+oddstrader,Colts,18,Texans,27,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,18,27,-12.5,44
+oddstrader,Cardinals,14,Chiefs,27,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,27,-15.5,40.5
+oddstrader,Saints,20,Bears,29,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,29,-11.5,48
+oddstrader,Buccaneers,21,Lions,25,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,21,25,-6,45
+oddstrader,Titans,25,Cowboys,30,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,25,30,-7.5,54.5
+oddstrader,Ravens,21,Panthers,23,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,21,23,-2.5,43
+oddstrader,Dolphins,14,Bills,31,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,14,31,-16,44.5
+oddstrader,Steelers,23,Eagles,15,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,15,5,37.5
+oddstrader,Jets,20,Chargers,22,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,20,22,-3,41.5
+oddstrader,Jaguars,27,Giants,18,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,18,6,46.5
+oddstrader,Raiders,16,Broncos,25,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,16,25,-10,40
+oddstrader,Vikings,23,49ers,24,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,23,24,-3,46
+oddstrader,Bengals,30,Commanders,22,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,30,22,6.5,54
+SBR,Texans,27,Colts,20,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,20,27,-12.5,44
+SBR,Bills,34,Dolphins,13,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,13,34,-16,44.5
+SBR,Panthers,27,Ravens,17,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,17,27,-2.5,43
+SBR,Bears,34,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,34,-11.5,48
+SBR,Cowboys,38,Titans,24,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,24,38,-7.5,54.5
+SBR,Lions,31,Buccaneers,20,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,20,31,-6,45
+SBR,Chiefs,37,Cardinals,17,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,17,37,-15.5,40.5
+SBR,Steelers,24,Eagles,20,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,24,20,5,37.5
+SBR,Chargers,24,Jets,17,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,24,-3,41.5
+SBR,Broncos,27,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,27,-10,40
+SBR,Jaguars,27,Giants,24,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,24,6,46.5
+SBR,Vikings,34,49ers,31,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,34,31,-3,46
+SBR,Bengals,34,Commanders,24,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,34,24,6.5,54
+copilot,Texans,27,Colts,17,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,17,27,-12.5,44
+copilot,Panthers,24,Ravens,21,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,21,24,-2.5,43
+copilot,Chiefs,35,Cardinals,14,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,35,-15.5,40.5
+copilot,Bills,34,Dolphins,13,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,13,34,-16,44.5
+copilot,Bears,31,Saints,16,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,16,31,-11.5,48
+copilot,Steelers,23,Eagles,19,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,19,5,37.5
+copilot,Lions,30,Buccaneers,21,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,21,30,-6,45
+copilot,Cowboys,27,Titans,20,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,20,27,-7.5,54.5
+copilot,Jets,21,Chargers,20,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,21,20,-3,41.5
+copilot,Jaguars,28,Giants,24,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,28,24,6,46.5
+copilot,Broncos,26,Raiders,16,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,16,26,-10,40
+copilot,Vikings,27,49ers,24,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,27,24,-3,46
+copilot,Bengals,31,Commanders,27,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,27,6.5,54
+NickWhalen,Texans,30,Colts,10,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,10,30,-12.5,44
+NickWhalen,Bills,30,Dolphins,16,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,16,30,-16,44.5
+NickWhalen,Panthers,23,Ravens,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,20,23,-2.5,43
+NickWhalen,Bears,38,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,38,-11.5,48
+NickWhalen,Cowboys,30,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,30,-7.5,54.5
+NickWhalen,Lions,23,Bucs,17,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,17,23,-6,45
+NickWhalen,Chiefs,30,Cardinals,14,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,30,-15.5,40.5
+NickWhalen,Steelers,20,Eagles,16,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,20,16,5,37.5
+NickWhalen,Chargers,21,Jets,17,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,21,-3,41.5
+NickWhalen,Jaguars,27,Giants,20,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,20,6,46.5
+NickWhalen,Broncos,24,Raiders,14,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,14,24,-10,40
+NickWhalen,Vikings,24,49ers,21,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,24,21,-3,46
+NickWhalen,Bengals,33,Commanders,24,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,33,24,6.5,54
+MaldonadoESPN,Chiefs,27,Cardinals,10,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,10,27,-15.5,40.5
+MoodyESPN,Chiefs,30,Cardinals,10,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,10,30,-15.5,40.5
+WalderESPN,Chiefs,26,Cardinals,20,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,20,26,-15.5,40.5
+MaldonadoESPN,Panthers,23,Ravens,17,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,17,23,-2.5,43
+MoodyESPN,Panthers,24,Ravens,20,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,20,24,-2.5,43
+WalderESPN,Panthers,27,Ravens,24,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,24,27,-2.5,43
+MaldonadoESPN,Bills,31,Dolphins,17,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,17,31,-16,44.5
+MoodyESPN,Bills,31,Dolphins,14,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,14,31,-16,44.5
+WalderESPN,Bills,33,Dolphins,9,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,9,33,-16,44.5
+MaldonadoESPN,Bears,27,Saints,20,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,27,-11.5,48
+MoodyESPN,Bears,30,Saints,17,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,17,30,-11.5,48
+WalderESPN,Bears,34,Saints,20,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,34,-11.5,48
+MaldonadoESPN,Eagles,20,Steelers,17,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,17,20,5,37.5
+MoodyESPN,Steelers,23,Eagles,16,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,16,5,37.5
+WalderESPN,Steelers,25,Eagles,18,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,25,18,5,37.5
+MaldonadoESPN,Lions,27,Buccaneers,21,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,21,27,-6,45
+MoodyESPN,Lions,27,Buccaneers,23,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,23,27,-6,45
+WalderESPN,Lions,30,Buccaneers,20,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,20,30,-6,45
+MaldonadoESPN,Cowboys,34,Titans,24,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,24,34,-7.5,54.5
+MoodyESPN,Cowboys,34,Titans,23,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,23,34,-7.5,54.5
+WalderESPN,Cowboys,30,Titans,27,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,27,30,-7.5,54.5
+MaldonadoESPN,Chargers,24,Jets,20,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,20,24,-3,41.5
+MoodyESPN,Chargers,23,Jets,17,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,17,23,-3,41.5
+WalderESPN,Chargers,23,Jets,20,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,20,23,-3,41.5
+MaldonadoESPN,Jaguars,27,Giants,20,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,20,6,46.5
+MoodyESPN,Jaguars,30,Giants,20,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,30,20,6,46.5
+WalderESPN,Jaguars,29,Giants,16,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,29,16,6,46.5
+MaldonadoESPN,Broncos,27,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,27,-10,40
+MoodyESPN,Broncos,27,Raiders,13,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,13,27,-10,40
+WalderESPN,Broncos,24,Raiders,20,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,20,24,-10,40
+MaldonadoESPN,Vikings,23,49ers,20,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,23,20,-3,46
+MoodyESPN,49ers,24,Vikings,20,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,20,24,-3,46
+WalderESPN,Vikings,24,49ers,23,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,24,23,-3,46
+MaldonadoESPN,Bengals,31,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,23,6.5,54
+MoodyESPN,Bengals,31,Commanders,23,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,31,23,6.5,54
+WalderESPN,Bengals,30,Commanders,17,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,30,17,6.5,54
+clutchpoints,Texans,21,Colts,16,INDHOU,4798417,IND,Colts,Indianapolis Colts,HOU,Texans,Houston Texans,16,21,-12.5,44
+clutchpoints,Bears,34,Saints,20,NOCHI,4798419,NO,Saints,New Orleans Saints,CHI,Bears,Chicago Bears,20,34,-11.5,48
+clutchpoints,Ravens,16,Panthers,15,BALCAR,4798422,BAL,Ravens,Baltimore Ravens,CAR,Panthers,Carolina Panthers,16,15,-2.5,43
+clutchpoints,Bills,32,Dolphins,12,MIABUF,4798424,MIA,Dolphins,Miami Dolphins,BUF,Bills,Buffalo Bills,12,32,-16,44.5
+clutchpoints,Titans,28,Cowboys,27,TENDAL,4798421,TEN,Titans,Tennessee Titans,DAL,Cowboys,Dallas Cowboys,28,27,-7.5,54.5
+clutchpoints,Chiefs,24,Cardinals,14,ARIKC,4798418,ARI,Cardinals,Arizona Cardinals,KC,Chiefs,Kansas City Chiefs,14,24,-15.5,40.5
+clutchpoints,Lions,29,Buccaneers,21,TBDET,4798420,TB,Buccaneers,Tampa Bay Buccaneers,DET,Lions,Detroit Lions,21,29,-6,45
+clutchpoints,Steelers,23,Eagles,16,PITPHI,4798427,PIT,Steelers,Pittsburgh Steelers,PHI,Eagles,Philadelphia Eagles,23,16,5,37.5
+clutchpoints,Chargers,20,Jets,12,NYJLAC,4798425,NYJ,Jets,New York Jets,LAC,Chargers,Los Angeles Chargers,12,20,-3,41.5
+clutchpoints,Broncos,28,Raiders,14,LVDEN,4798426,LV,Raiders,Las Vegas Raiders,DEN,Broncos,Denver Broncos,14,28,-10,40
+clutchpoints,Jaguars,27,Giants,17,JACNYG,4798423,JAC,Jaguars,Jacksonville Jaguars,NYG,Giants,New York Giants,27,17,6,46.5
+clutchpoints,49ers,27,Vikings,7,MINSF,4798237,MIN,Vikings,Minnesota Vikings,SF,49ers,San Francisco 49ers,7,27,-3,46
+clutchpoints,Bengals,33,Commanders,13,CINWAS,4798428,CIN,Bengals,Cincinnati Bengals,WAS,Commanders,Washington Commanders,33,13,6.5,54

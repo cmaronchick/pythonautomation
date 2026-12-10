@@ -9,6 +9,42 @@ from selenium.webdriver.support import expected_conditions as EC
 
 # Setup the Chrome WebDriver
 
+
+teamTable = {
+    'Kansas City': 'Chiefs',
+    'Washington': 'Commanders',
+    'Green Bay': 'Packers',
+    'San Francisco': '49ers',
+    'Las Vegas': 'Raiders',
+    'Baltimore': 'Ravens',
+    'Jacksonville': 'Jaguars',
+    'L.A. Chargers': 'Chargers',
+    'Detroit': 'Lions',
+    'Cincinnati': 'Bengals',
+    'Philadelphia': 'Eagles',
+    'Miami': 'Dolphins',
+    'Buffalo': 'Bills',
+    'Carolina': 'Panthers',
+    'Houston': 'Texans',
+    'Dallas': 'Cowboys',
+    'L.A. Rams': 'Rams',
+    'Tennessee': 'Titans',
+    'New Orleans': 'Saints',
+    'N.Y. Giants': 'Giants',
+    'Chicago': 'Bears',
+    'Tampa Bay': 'Buccaneers',
+    'Atlanta': 'Falcons',
+    'Cleveland': 'Browns',
+    'Arizona': 'Cardinals',
+    'Denver': 'Broncos',
+    'New England': 'Patriots',
+    'Minnesota': 'Vikings',
+    'Pittsburgh': 'Steelers',
+    'Seattle': 'Seahawks',
+    'N.Y. Jets': 'Jets',
+    'Miami': 'Dolphins'
+}
+
 imageTable = {
     'Entity_1569032072644.png': 'Steelers',
     'https://images.jifo.co/21540751_1589234309546.png': 'Chiefs',
@@ -79,13 +115,13 @@ def fetch_oddstrader_data(weeknum, make_driver):
                     # driver.find_element(By.CSS_SELECTOR,          "div[class^='dd algo algo-sr']")
                     print(len(teamsDiv))
                     awaySpans = teamsDiv[0].find_elements(By.TAG_NAME,"span")
-                    awayTeam = awaySpans[0].text
+                    awayTeam = teamTable[awaySpans[0].text]
                     awayTeamScore = awaySpans[len(awaySpans)-1].text
                     if awayTeamScore != '':
                         awayTeamScore = int(awayTeamScore)
                     print('awayTeam: ', awayTeam, awayTeamScore)
                     homeSpans = teamsDiv[1].find_elements(By.TAG_NAME, "span") 
-                    homeTeam = homeSpans[0].text
+                    homeTeam = teamTable[homeSpans[0].text]
                     homeTeamScore = homeSpans[len(homeSpans)-1].text
                     if homeTeamScore != '':
                         homeTeamScore = int(homeTeamScore)

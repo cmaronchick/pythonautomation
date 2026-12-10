@@ -18,6 +18,41 @@ def make_driver() -> webdriver.Chrome:
     options.add_argument("--window-size=1440,1200")
     return webdriver.Chrome(options=options)
 
+teamTable = {
+    'KC': 'Chiefs',
+    'WAS': 'Commanders',
+    'GB': 'Packers',
+    'SF': '49ers',
+    'LV': 'Raiders',
+    'BAL': 'Ravens',
+    'JAC': 'Jaguars',
+    'LAC': 'Chargers',
+    'DET': 'Lions',
+    'CIN': 'Bengals',
+    'PHI': 'Eagles',
+    'MIA': 'Dolphins',
+    'BUF': 'Bills',
+    'CAR': 'Panthers',
+    'HOU': 'Texans',
+    'DAL': 'Cowboys',
+    'LA': 'Rams',
+    'TEN': 'Titans',
+    'NO': 'Saints',
+    'NYG': 'Giants',
+    'CHI': 'Bears',
+    'TB': 'Buccaneers',
+    'ATL': 'Falcons',
+    'CLE': 'Browns',
+    'ARI': 'Cardinals',
+    'DEN': 'Broncos',
+    'NE': 'Patriots',
+    'MIN': 'Vikings',
+    'PIT': 'Steelers',
+    'SEA': 'Seahawks',
+    'NYJ': 'Jets',
+    'MIA': 'Dolphins'
+}
+
 imageTable = {
     'Entity_1569032072644.png': 'Steelers',
     'https://images.jifo.co/21540751_1589234309546.png': 'Chiefs',
@@ -81,8 +116,8 @@ def fetch_oddsshark_data(weeknum, make_driver):
                 
                 teams = game.find_elements(By.CLASS_NAME, 'game-prediction-team-name')
                 scores = game.find_elements(By.CLASS_NAME, 'game-prediction-score')
-                awayTeam = teams[0].text
-                homeTeam = teams[1].text
+                awayTeam = teamTable[teams[0].text]
+                homeTeam = teamTable[teams[1].text]
                 # if scores[1].text == '-' or scores[3].text == '-':
                 #     continue
                 awayTeamScore = round(float(scores[0].text))
