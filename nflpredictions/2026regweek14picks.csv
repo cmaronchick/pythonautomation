@@ -1,19 +1,4 @@
 Source,Winner,Winner Score,Loser,Loser Score
-TylerSullivan,Eagles,23,Colts,21
-TylerSullivan,Panthers,30,Saints,20
-TylerSullivan,Jets,27,Broncos,24
-TylerSullivan,Packers,30,Bills,26
-TylerSullivan,Jaguars,33,Steelers,21
-TylerSullivan,Vikings,23,Patriots,20
-TylerSullivan,Buccaneers,24,Ravens,23
-TylerSullivan,Browns,27,Falcons,20
-TylerSullivan,Lions,33,Titans,23
-TylerSullivan,Bears,35,Dolphins,17
-TylerSullivan,Texans,24,Commanders,20
-TylerSullivan,Chiefs,27,Bengals,23
-TylerSullivan,Raiders,24,Chargers,21
-TylerSullivan,49ers,28,Rams,21
-TylerSullivan,Seahawks,30,Giants,20
 PetePrisco,Vikings,22,Patriots,14
 PetePrisco,Chiefs,24,Bengals,20
 PetePrisco,Browns,20,Falcons,13
@@ -73,6 +58,141 @@ VinnieIyer,49ers,31,Rams,20
 VinnieIyer,Seahawks,23,Giants,20
 VinnieIyer,Bills,30,,22
 VinnieIyer,Jaguars,23,Steelers,20
+JarrettBell,Patriots,23,Minnesota Vikings,21
+NickBrinkerhoff,Vikings,27,Minnesota Vikings,16
+ChrisBumbaca,Patriots,22,Minnesota Vikings,19
+NateDavis,Vikings,20,Minnesota Vikings,16
+AdamKaufman,Vikings,20,Minnesota Vikings,17
+MikeMiddlehurst-Schwartz,Vikings,24,Minnesota Vikings,13
+JarrettBell,Ravens,20,Buccaneers,17
+NickBrinkerhoff,Ravens,24,Buccaneers,20
+ChrisBumbaca,Buccaneers,26,Ravens,23
+NateDavis,Buccaneers,24,Ravens,23
+AdamKaufman,Buccaneers,23,Ravens,20
+MikeMiddlehurst-Schwartz,Buccaneers,27,Ravens,23
+JarrettBell,Panthers,30,Saints,24
+NickBrinkerhoff,Panthers,27,Saints,21
+ChrisBumbaca,Panthers,27,Saints,24
+NateDavis,Panthers,27,Saints,16
+AdamKaufman,Panthers,24,Saints,17
+MikeMiddlehurst-Schwartz,Panthers,28,Saints,20
+JarrettBell,Browns,27,Falcons,20
+NickBrinkerhoff,Browns,24,Falcons,17
+ChrisBumbaca,Browns,21,Falcons,12
+NateDavis,Browns,27,Falcons,20
+AdamKaufman,Browns,23,Falcons,13
+MikeMiddlehurst-Schwartz,Browns,24,Falcons,21
+JarrettBell,Lions,31,Titans,10
+NickBrinkerhoff,Lions,38,Titans,31
+ChrisBumbaca,Lions,*45,Titans,20*
+NateDavis,Lions,23,Titans,16
+AdamKaufman,Lions,27,Titans,17
+MikeMiddlehurst-Schwartz,Lions,31,Titans,20
+JarrettBell,Bears,*34,Dolphins,13*
+NickBrinkerhoff,Bears,*34,Dolphins,6*
+ChrisBumbaca,Bears,31,Dolphins,11
+NateDavis,Bears,*30,Dolphins,13*
+AdamKaufman,Bears,*34,Dolphins,13*
+MikeMiddlehurst-Schwartz,Bears,*38,Dolphins,13*
+JarrettBell,Broncos,27,Jets,20
+NickBrinkerhoff,Broncos,21,Jets,15
+ChrisBumbaca,Broncos,24,Jets,22
+NateDavis,Broncos,23,Jets,20
+AdamKaufman,Broncos,23,Jets,20
+MikeMiddlehurst-Schwartz,Broncos,26,Jets,17
+JarrettBell,Eagles,24,Colts,17
+NickBrinkerhoff,Eagles,28,Colts,23
+ChrisBumbaca,Colts,31,Eagles,28
+NateDavis,Eagles,23,Colts,20
+AdamKaufman,Eagles,24,Colts,21
+MikeMiddlehurst-Schwartz,Eagles,28,Colts,19
+JarrettBell,Commanders,24,Texans,20
+NickBrinkerhoff,Commanders,24,Texans,21
+ChrisBumbaca,Texans,24,Commanders,20
+NateDavis,Commanders,23,Texans,20
+AdamKaufman,Texans,24,Commanders,20
+MikeMiddlehurst-Schwartz,Texans,28,Commanders,16
+JarrettBell,Bengals,23,Chiefs,20
+NickBrinkerhoff,Bengals,27,Chiefs,23
+ChrisBumbaca,Chiefs,21,Bengals,20
+NateDavis,Chiefs,28,Bengals,24
+AdamKaufman,Bengals,24,Chiefs,21
+MikeMiddlehurst-Schwartz,Chiefs,27,Bengals,21
+JarrettBell,Raiders,21,Chargers,16
+NickBrinkerhoff,Chargers,26,Raiders,23
+ChrisBumbaca,Raiders,24,Chargers,17
+NateDavis,Raiders,30,Chargers,23
+AdamKaufman,Raiders,24,Chargers,20
+MikeMiddlehurst-Schwartz,Chargers,24,Raiders,23
+JarrettBell,Seahawks,27,Giants,24
+NickBrinkerhoff,Seahawks,30,Giants,20
+ChrisBumbaca,Seahawks,21,Giants,13
+NateDavis,Seahawks,27,Giants,20
+AdamKaufman,Seahawks,24,Giants,17
+MikeMiddlehurst-Schwartz,Seahawks,24,Giants,16
+JarrettBell,49ers,24,Rams,20
+NickBrinkerhoff,49ers,24,Rams,16
+ChrisBumbaca,Rams,23,49ers,20
+NateDavis,49ers,27,Rams,16
+AdamKaufman,49ers,27,Rams,17
+MikeMiddlehurst-Schwartz,49ers,28,Rams,17
+JarrettBell,Bills,31,Packers,27
+NickBrinkerhoff,Packers,27,Bills,20
+ChrisBumbaca,Bills,28,Packers,24
+NateDavis,Bills,30,Packers,23
+AdamKaufman,Packers,27,Bills,24
+MikeMiddlehurst-Schwartz,Bills,27,Packers,23
+JarrettBell,Jaguars,20,Steelers,16
+NickBrinkerhoff,Jaguars,23,Steelers,13
+ChrisBumbaca,Jaguars,24,Steelers,13
+NateDavis,Jaguars,27,Steelers,17
+AdamKaufman,Jaguars,20,Steelers,17
+MikeMiddlehurst-Schwartz,Jaguars,28,Steelers,17
+Jeremy Bergman NFL,Vikings,20,Patriots,16
+Brooke Cersosimo NFL,Vikings,23,Patriots,13
+Gennaro Filice NFL,Vikings,21,Patriots,17
+Jeremy Bergman NFL,Ravens,23,Buccaneers,20
+Brooke Cersosimo NFL,Buccaneers,19,Ravens,16
+Gennaro Filice NFL,Buccaneers,23,Ravens,21
+Jeremy Bergman NFL,Panthers,30,Saints,17
+Brooke Cersosimo NFL,Panthers,29,Saints,17
+Gennaro Filice NFL,Panthers,26,Saints,22
+Jeremy Bergman NFL,Browns,23,Falcons,16
+Brooke Cersosimo NFL,Browns,17,Falcons,14
+Gennaro Filice NFL,Browns,20,Falcons,17
+Jeremy Bergman NFL,Lions,38,Titans,24
+Brooke Cersosimo NFL,Lions,31,Titans,24
+Gennaro Filice NFL,Lions,35,Titans,27
+Jeremy Bergman NFL,Bears,38,Dolphins,14
+Brooke Cersosimo NFL,Bears,40,Dolphins,14
+Gennaro Filice NFL,Bears,34,Dolphins,12
+Jeremy Bergman NFL,Broncos,17,Jets,16
+Brooke Cersosimo NFL,Broncos,21,Jets,20
+Gennaro Filice NFL,Broncos,22,Jets,18
+Jeremy Bergman NFL,Eagles,28,Colts,26
+Brooke Cersosimo NFL,Colts,23,Eagles,22
+Gennaro Filice NFL,Eagles,24,Colts,20
+Jeremy Bergman NFL,Commanders,19,Texans,17
+Brooke Cersosimo NFL,Texans,28,Commanders,21
+Gennaro Filice NFL,Texans,30,Commanders,23
+Jeremy Bergman NFL,Bengals,23,Chiefs,20
+Brooke Cersosimo NFL,Chiefs,25,Bengals,20
+Gennaro Filice NFL,Chiefs,24,Bengals,21
+Jeremy Bergman NFL,Raiders,27,Chargers,23
+Brooke Cersosimo NFL,Raiders,30,Chargers,21
+Gennaro Filice NFL,Raiders,24,Chargers,20
+Jeremy Bergman NFL,Giants,19,Seahawks,17
+Brooke Cersosimo NFL,Seahawks,24,Giants,13
+Gennaro Filice NFL,Seahawks,23,Giants,17
+Jeremy Bergman NFL,49ers,27,Rams,17
+Brooke Cersosimo NFL,49ers,28,Rams,17
+Gennaro Filice NFL,49ers,26,Rams,20
+Jeremy Bergman NFL,Bills,24,Packers,20
+Brooke Cersosimo NFL,Packers,30,Bills,24
+Gennaro Filice NFL,Bills,29,Packers,26
+Jeremy Bergman NFL,Jaguars,25,Steelers,17
+Brooke Cersosimo NFL,Jaguars,20,Steelers,16
+Gennaro Filice NFL,Jaguars,20,Steelers,16
 oddsshark,Vikings,22,Patriots,20
 oddsshark,Buccaneers,21,Ravens,20
 oddsshark,Texans,21,Commanders,22
@@ -130,7 +250,8 @@ NickWhalen,Seahawks,27,Giants,17
 NickWhalen,49ers,24,Rams,20
 NickWhalen,Bills,34,Packers,30
 NickWhalen,Jaguars,21,Steelers,15
-Sportsnaut,,<class 'ValueError'>
-DataSkrive,https://www.foxsports.com/articles/nfl/2026-nfl-week-14-predictions-betting-odds-tv-schedule
-Jeremy Cluff,https://www.azcentral.com/story/sports/nfl/2026/11/30/nfl-week-13-picks-predictions-projections-game-scores/90796295007/
-Rotowire,https://www.rotowire.com/betting/nfl/odds/week-14
+Sportsnaut,,<class 'ValueError'>,,
+TylerSullivan,https://www.cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026/,Timeout,,
+DataSkrive,https://www.foxsports.com/articles/nfl/2026-nfl-week-14-predictions-betting-odds-tv-schedule,,,
+Jeremy Cluff,https://www.azcentral.com/story/sports/nfl/2026/12/07/nfl-week-14-picks-predictions-projections-game-scores-2026-season/90796378007/,Timeout,,
+Rotowire,https://www.rotowire.com/betting/nfl/odds/week-14,,,
