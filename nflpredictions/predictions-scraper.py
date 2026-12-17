@@ -47,7 +47,7 @@ def make_driver() -> webdriver.Chrome:
 #https://www.cbssports.com/writers/jared-dubin/6/
 
 ts = {
-    'url': 'https://www.cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026/',
+    'url': 'https://www.cbssports.com/nfl/news/nfl-week-15-picks-predictions-best-bets-cowboys-rams-2026/',
     'name': 'TylerSullivan',
     'searchTerm': 'Projected',
     'searchTag': 'strong',
@@ -56,7 +56,7 @@ ts = {
     # https://www.cbssports.com/writers/tyler-sullivan/
 }
 pp = {
-    'url': 'https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/',
+    'url': 'https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/',
     'name': 'PetePrisco',
     'searchTerm': 'Pick:',
     'searchTag': 'strong',
@@ -66,7 +66,7 @@ pp = {
 }
 
 breech = {
-    'url': 'https://www.cbssports.com/nfl/news/nfl-week-14-picks-score-predictions-packers-bills-vikings-pats-49ers/',
+    'url': 'https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/',
     'name': 'JohnBreech',
     'searchTerm': 'PICK:',
     'searchTag': 'strong',
@@ -106,7 +106,7 @@ pfn = {
 }
 
 sz = {
-    'url': 'https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-14-01m99x7nyeq4',
+    'url': 'https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-15',
     'name': 'NFL Spinzone',
     'searchTerm': 'Prediction:',
     'searchTag': 'strong',
@@ -133,7 +133,7 @@ bleacher = {
 }
 
 bender = {
-    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-week-14/3892fc82a371959ab2d264b6',
+    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-week-15-bills-bears-rams/964c9a4be0676a0996268f0f',
     'name': 'BillBender',
     'searchTerm': 'Pick:',
     'searchTag': 'strong',
@@ -142,7 +142,7 @@ bender = {
 }
 
 iyer = {
-    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-14/90cf10bee60400a437bf0be4'
+    'url': 'https://www.sportingnews.com/us/nfl/news/nfl-picks-predictions-against-spread-week-15/e6e540c428827da3a7cf5b3b'
     # https://www.sportingnews.com/us/author/vinnie-iyer
 }
 
@@ -195,7 +195,7 @@ clutchpoints = {
 }
 
 rotowire = {
-    'url': 'https://www.rotowire.com/football/article/nfl-week-14-picks-against-the-spread-score-predictions-150796', 
+    'url': 'https://www.rotowire.com/football/article/nfl-week-15-picks-against-the-spread-predictions-152034', 
     'name': 'NickWhalen',
     'searchTerm': 'The pick:',
     'separator': ' - '
