@@ -1,5 +1,8 @@
 # Python script for web scraping to extract data from a website
+import os
+import platform
 import requests, sys, datetime
+from pathlib import Path
 from bs4 import BeautifulSoup
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
@@ -83,7 +86,7 @@ foxsports = {
 }
 
 azc = {
-    'url': 'https://www.azcentral.com/story/sports/nfl/2026/11/30/nfl-week-13-picks-predictions-projections-game-scores/90796295007/',
+    'url': 'https://www.azcentral.com/story/sports/nfl/2026/12/07/nfl-week-14-picks-predictions-projections-game-scores-2026-season/90796378007/',
     'name': 'Jeremy Cluff', # Jenna Ortiz', # 
     'searchTerm': 'Prediction', # cluff: 'Prediction:'
     'searchTag': 'strong',
@@ -278,7 +281,39 @@ def safe_get_url(driver, url, timeout=35):
 # article = driver.find_element(By.CLASS_NAME, "Article-content")
 # picks = driver.find_element(By.TAG_NAME, "strong")
 rows = []
-chrome_driver_path = './chromedriver'
+
+
+def get_chromedriver_path():
+    system = platform.system().lower()
+    repo_root = Path(__file__).resolve().parent
+
+    candidates = []
+    if system == "darwin":
+        candidates.extend([
+            Path('/Users/chrisaronchick/Downloads/chromedriver_mac64/chromedriver'),
+            Path('/Users/chrisaronchick/Downloads/chromedriver_mac64'),
+            repo_root / 'chromedriver',
+            repo_root / 'chrome-mac-x64' / 'chromedriver',
+        ])
+    elif system == "windows":
+        candidates.extend([
+            repo_root / 'chromedriver-win64' / 'chromedriver.exe',
+            repo_root / 'chromedriver.exe',
+        ])
+    else:
+        candidates.extend([
+            repo_root / 'chromedriver',
+            repo_root / 'chromedriver.exe',
+        ])
+
+    for candidate in candidates:
+        if os.path.exists(candidate):
+            return str(candidate)
+
+    return str(repo_root / ('chromedriver.exe' if system == 'windows' else 'chromedriver'))
+
+
+chrome_driver_path = get_chromedriver_path()
 
 service = Service(chrome_driver_path)
 weboptions = webdriver.ChromeOptions()
