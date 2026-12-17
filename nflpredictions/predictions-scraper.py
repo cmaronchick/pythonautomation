@@ -226,7 +226,7 @@ rotoballer = {
 }
 
 pft = {
-    'url': 'https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks',
+    'url': 'https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-' + str(weeknum) + '-2026-nfl-picks',
     'name': 'PFT',
     'separator': ', ',
     'searchXPath': "//p[(normalize-space(.) = normalize-space(b) or normalize-space(.) = normalize-space(strong)) and contains(., ',') and substring(normalize-space(.), string-length(normalize-space(.))) = '.']"
