@@ -1,0 +1,266 @@
+Source,Winner,Winner Score,Loser,Loser Score
+PetePrisco,Chiefs,20,Rams,16
+PetePrisco,Lions,33,Falcons,29
+PetePrisco,Bears,37,Jaguars,32
+PetePrisco,Bengals,24,Browns,13
+PetePrisco,Packers,27,Saints,13
+PetePrisco,49ers,27,Giants,24
+PetePrisco,Buccaneers,23,Chargers,20
+PetePrisco,Commanders,31,Titans,27
+PetePrisco,Eagles,23,Cardinals,16
+PetePrisco,Broncos,28,Dolphins,10
+PetePrisco,Vikings,27,Panthers,23
+PetePrisco,Bills,29,Patriots,20
+PetePrisco,Steelers,23,Texans,21
+PetePrisco,Seahawks,35,Cowboys,27
+BillBender,Rams,24,Chiefs,21
+BillBender,Lions,30,Falcons,20
+BillBender,Bears,26,Jaguars,19
+BillBender,Bengals,23,Browns,20
+BillBender,Commanders,24,Titans,14
+BillBender,Packers,26,Saints,23
+BillBender,Buccaneers,28,Chargers,13
+BillBender,Broncos,31,Dolphins,18
+BillBender,Eagles,23,Cardinals,13
+BillBender,Vikings,21,Panthers,19
+BillBender,Bills,34,Patriots,22
+BillBender,Steelers,22,Texans,20
+BillBender,Seahawks,32,Cowboys,24
+Jeremy Cluff,Rams,24,Chiefs,21
+Jeremy Cluff,Lions,30,Falcons,23
+Jeremy Cluff,Bears,27,Jaguars,24
+Jeremy Cluff,Bengals,23,Browns,20
+Jeremy Cluff,Packers,27,Saints,17
+Jeremy Cluff,49ers,24,Giants,17
+Jeremy Cluff,Buccaneers,28,Chargers,13
+Jeremy Cluff,Commanders,30,Titans,20
+Jeremy Cluff,Eagles,24,Cardinals,16
+Jeremy Cluff,Broncos,31,Dolphins,13
+Jeremy Cluff,Vikings,23,Panthers,20
+Jeremy Cluff,Bills,27,Patriots,19
+Jeremy Cluff,Steelers,21,Texans,17
+Jeremy Cluff,Seahawks,27,Cowboys,23
+PFT,Chiefs,24,Rams,21
+PFT,Lions,30,Falcons,21
+PFT,Bears,17,Jaguars,13
+PFT,Bengals,27,Browns,17
+PFT,Packers,24,Saints,16
+PFT,Giants,24,49ers,21
+PFT,Buccaneers,23,Chargers,7
+PFT,Commanders,30,Titans,21
+PFT,Eagles,27,Cardinals,13
+PFT,Broncos,70,Dolphins,20
+PFT,Vikings,24,Panthers,16
+PFT,Bills,34,Patriots,20
+PFT,Steelers,17,Texans,10
+PFT,Seahawks,34,Cowboys,20
+JarrettBell,Rams,24,Chiefs,20
+NickBrinkerhoff,Rams,23,Chiefs,17
+ChrisBumbaca,Rams,21,Chiefs,20
+NateDavis,Rams,24,Chiefs,20
+AdamKaufman,Rams,23,Chiefs,20
+MikeMiddlehurst-Schwartz,Chiefs,23,Rams,19
+JarrettBell,Lions,34,Falcons,24
+NickBrinkerhoff,Lions,38,Falcons,20
+ChrisBumbaca,Lions,34,Falcons,21
+NateDavis,Lions,33,Falcons,23
+AdamKaufman,Lions,31,Falcons,23
+MikeMiddlehurst-Schwartz,Lions,30,Falcons,17
+JarrettBell,Bears,24,Jaguars,20
+NickBrinkerhoff,Bears,24,Jaguars,20
+ChrisBumbaca,Bears,24,Jaguars,19
+NateDavis,Bears,27,Jaguars,23
+AdamKaufman,Bears,28,Jaguars,24
+MikeMiddlehurst-Schwartz,Bears,28,Jaguars,20
+JarrettBell,Browns,20,Bengals,17
+NickBrinkerhoff,Bengals,27,Browns,13
+ChrisBumbaca,Bengals,20,Browns,17
+NateDavis,Bengals,27,Browns,23
+AdamKaufman,Bengals,27,Browns,16
+MikeMiddlehurst-Schwartz,Bengals,31,Browns,17
+JarrettBell,Packers,30,Saints,20
+NickBrinkerhoff,Packers,23,Saints,10
+ChrisBumbaca,Packers,28,Saints,21
+NateDavis,Packers,26,Saints,13
+AdamKaufman,Packers,24,Saints,13
+MikeMiddlehurst-Schwartz,Packers,26,Saints,10
+JarrettBell,49ers,24,Giants,21
+NickBrinkerhoff,49ers,27,Giants,17
+ChrisBumbaca,49ers,27,Giants,20
+NateDavis,49ers,27,Giants,17
+AdamKaufman,49ers,24,Giants,20
+MikeMiddlehurst-Schwartz,49ers,34,Giants,16
+JarrettBell,Buccaneers,21,Chargers,16
+NickBrinkerhoff,Buccaneers,21,Chargers,12
+ChrisBumbaca,Buccaneers,21,Chargers,19
+NateDavis,Buccaneers,20,Chargers,17
+AdamKaufman,Buccaneers,23,Chargers,20
+MikeMiddlehurst-Schwartz,Buccaneers,20,Chargers,16
+JarrettBell,Commanders,24,Titans,16
+NickBrinkerhoff,Titans,31,Commanders,28
+ChrisBumbaca,Commanders,32,Titans,26
+NateDavis,Commanders,34,Titans,23
+AdamKaufman,Commanders,30,Titans,23
+MikeMiddlehurst-Schwartz,Commanders,30,Titans,27
+JarrettBell,Eagles,20,Cardinals,17
+NickBrinkerhoff,Eagles,24,Cardinals,10
+ChrisBumbaca,Eagles,24,Cardinals,14
+NateDavis,Eagles,27,Cardinals,23
+AdamKaufman,Eagles,24,Cardinals,13
+MikeMiddlehurst-Schwartz,Eagles,28,Cardinals,6
+JarrettBell,Broncos,30,Dolphins,17
+NickBrinkerhoff,Broncos,20,Dolphins,6
+ChrisBumbaca,Broncos,27,Dolphins,7
+NateDavis,Broncos,27,Dolphins,13
+AdamKaufman,Broncos,24,Dolphins,9
+MikeMiddlehurst-Schwartz,Broncos,23,Dolphins,10
+JarrettBell,Vikings,20,Panthers,17
+NickBrinkerhoff,Vikings,23,Panthers,17
+ChrisBumbaca,Vikings,23,Panthers,21
+NateDavis,Vikings,23,Panthers,13
+AdamKaufman,Vikings,24,Panthers,21
+MikeMiddlehurst-Schwartz,Vikings,27,Panthers,16
+JarrettBell,Bills,31,Patriots,23
+NickBrinkerhoff,Bills,31,Patriots,16
+ChrisBumbaca,Bills,29,Patriots,22
+NateDavis,Bills,30,Patriots,17
+AdamKaufman,Bills,27,Patriots,16
+MikeMiddlehurst-Schwartz,Bills,30,Patriots,14
+JarrettBell,Texans,20,Steelers,16
+NickBrinkerhoff,Steelers,20,Texans,17
+ChrisBumbaca,Texans,23,Steelers,17
+NateDavis,Texans,30,Steelers,6
+AdamKaufman,Texans,23,Steelers,20
+MikeMiddlehurst-Schwartz,Texans,26,Steelers,14
+JarrettBell,Seahawks,31,Cowboys,24
+NickBrinkerhoff,Seahawks,34,Cowboys,23
+ChrisBumbaca,Seahawks,27,Cowboys,24
+NateDavis,Seahawks,32,Cowboys,17
+AdamKaufman,Seahawks,28,Cowboys,24
+MikeMiddlehurst-Schwartz,Seahawks,30,Cowboys,17
+Jeremy Bergman NFL,Chiefs,20,Rams,16
+Brooke Cersosimo NFL,Rams,20,Chiefs,16
+Gennaro Filice NFL,Rams,23,Chiefs,21
+Jeremy Bergman NFL,Lions,30,Falcons,20
+Brooke Cersosimo NFL,Lions,38,Falcons,20
+Gennaro Filice NFL,Lions,32,Falcons,24
+Jeremy Bergman NFL,Jaguars,20,Bears,16
+Brooke Cersosimo NFL,Bears,24,Jaguars,17
+Gennaro Filice NFL,Bears,27,Jaguars,23
+Jeremy Bergman NFL,Bengals,24,Browns,16
+Brooke Cersosimo NFL,Bengals,19,Browns,13
+Gennaro Filice NFL,Bengals,25,Browns,17
+Jeremy Bergman NFL,Packers,31,Saints,17
+Brooke Cersosimo NFL,Packers,31,Saints,14
+Gennaro Filice NFL,Packers,23,Saints,14
+Jeremy Bergman NFL,49ers,23,Giants,14
+Brooke Cersosimo NFL,49ers,26,Giants,23
+Gennaro Filice NFL,49ers,26,Giants,18
+Jeremy Bergman NFL,Buccaneers,30,Chargers,16
+Brooke Cersosimo NFL,Buccaneers,17,Chargers,12
+Gennaro Filice NFL,Buccaneers,24,Chargers,13
+Jeremy Bergman NFL,Commanders,33,Titans,24
+Brooke Cersosimo NFL,Titans,24,Commanders,23
+Gennaro Filice NFL,Commanders,26,Titans,20
+Jeremy Bergman NFL,Eagles,20,Cardinals,13
+Brooke Cersosimo NFL,Eagles,19,Cardinals,9
+Gennaro Filice NFL,Eagles,22,Cardinals,16
+Jeremy Bergman NFL,Broncos,23,Dolphins,3
+Brooke Cersosimo NFL,Broncos,23,Dolphins,7
+Gennaro Filice NFL,Broncos,24,Dolphins,6
+Jeremy Bergman NFL,Vikings,20,Panthers,17
+Brooke Cersosimo NFL,Vikings,22,Panthers,17
+Gennaro Filice NFL,Vikings,27,Panthers,21
+Jeremy Bergman NFL,Bills,29,Patriots,16
+Brooke Cersosimo NFL,Bills,35,Patriots,13
+Gennaro Filice NFL,Bills,31,Patriots,20
+Jeremy Bergman NFL,Steelers,18,Texans,16
+Brooke Cersosimo NFL,Texans,24,Steelers,16
+Gennaro Filice NFL,Steelers,21,Texans,20
+Jeremy Bergman NFL,Seahawks,21,Cowboys,20
+Brooke Cersosimo NFL,Seahawks,33,Cowboys,20
+Gennaro Filice NFL,Seahawks,30,Cowboys,24
+oddsshark,Chiefs,22,Rams,22
+oddsshark,Commanders,23,Titans,19
+oddsshark,Packers,26,Saints,21
+oddsshark,49ers,27,Giants,19
+oddsshark,Jaguars,20,Bears,22
+oddsshark,Chargers,16,Buccaneers,22
+oddsshark,Lions,27,Falcons,24
+oddsshark,Bengals,24,Browns,18
+oddsshark,Eagles,21,Cardinals,20
+oddsshark,Dolphins,12,Broncos,26
+oddsshark,Bills,24,Patriots,18
+oddsshark,Panthers,23,Vikings,26
+oddsshark,Texans,19,Steelers,20
+oddsshark,Cowboys,22,Seahawks,28
+SBR,Rams,24,Chiefs,20
+SBR,Bengals,24,Browns,17
+SBR,Lions,34,Falcons,20
+SBR,Packers,27,Saints,16
+SBR,Jaguars,27,Bears,24
+SBR,Buccaneers,27,Chargers,17
+SBR,49ers,31,Giants,23
+SBR,Commanders,30,Titans,17
+SBR,Broncos,23,Dolphins,13
+SBR,Eagles,27,Cardinals,17
+SBR,Bills,30,Patriots,16
+SBR,Vikings,24,Panthers,20
+SBR,Steelers,24,Texans,20
+SBR,Seahawks,27,Cowboys,24
+clutchpoints,Chiefs,28,Rams,25
+clutchpoints,Bears,35,Jaguars,30
+clutchpoints,Commanders,28,Titans,23
+clutchpoints,Buccaneers,24,Chargers,12
+clutchpoints,Lions,33,Falcons,20
+clutchpoints,Bengals,24,Browns,23
+clutchpoints,Packers,27,Saints,13
+clutchpoints,49ers,26,Giants,24
+clutchpoints,Eagles,21,Cardinals,14
+clutchpoints,Broncos,20,Dolphins,10
+clutchpoints,Vikings,27,Panthers,24
+clutchpoints,Bills,31,Patriots,21
+clutchpoints,Texans,20,Steelers,16
+clutchpoints,Seahawks,38,Cowboys,35
+NickWhalen,Chiefs,24,Rams,20
+NickWhalen,Lions,30,Falcons,27
+NickWhalen,Bears,23,Jaguars,17
+NickWhalen,Bengals,23,Browns,13
+NickWhalen,Packers,27,Saints,17
+NickWhalen,49ers,27,Giants,23
+NickWhalen,Buccaneers,23,Chargers,20
+NickWhalen,Commanders,24,Titans,23
+NickWhalen,Eagles,24,Cardinals,14
+NickWhalen,Broncos,27,Dolphins,13
+NickWhalen,Vikings,27,Panthers,17
+NickWhalen,Bills,28,Patriots,14
+NickWhalen,Steelers,23,Texans,20
+NickWhalen,Seahawks,31,Cowboys,27
+VinnieIyer,Chiefs,23,Rams,20
+VinnieIyer,Lions,34,Falcons,17
+VinnieIyer,Bears,27,Jaguars,24
+VinnieIyer,Bengals,27,Browns,17
+VinnieIyer,Packers,24,Saints,20
+VinnieIyer,49ers,31,Giants,17
+VinnieIyer,Buccaneers,24,Chargers,14
+VinnieIyer,Commanders,24,Titans,27
+VinnieIyer,Eagles,24,Cardinals,17
+VinnieIyer,Broncos,27,Dolphins,17
+VinnieIyer,Vikings,24,Panthers,17
+VinnieIyer,Bills,27,Patriots,20
+VinnieIyer,Steelers,20,Texans,17
+VinnieIyer,Seahawks,34,Cowboys,24
+TylerSullivan,Chiefs,23,Rams,24
+TylerSullivan,Lions,30,Falcons,21
+TylerSullivan,Bears,30,Jaguars,24
+TylerSullivan,Bengals,26,Browns,20
+TylerSullivan,Packers,27,Saints,16
+TylerSullivan,49ers,30,Giants,20
+TylerSullivan,Buccaneers,28,Chargers,21
+TylerSullivan,Commanders,24,Titans,27
+TylerSullivan,Eagles,26,Cardinals,21
+TylerSullivan,Broncos,33,Dolphins,16
+TylerSullivan,Vikings,28,Panthers,21
+TylerSullivan,Bills,27,Patriots,20
+TylerSullivan,Steelers,23,Texans,21
+TylerSullivan,Seahawks,33,Cowboys,24

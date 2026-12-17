@@ -18,6 +18,42 @@ weboptionsHC.add_argument('disable-notifications')
 weboptionsHC.add_argument("--log-level=3")
 weboptionsHC.page_load_strategy = 'eager'
 articleNumber = 16
+
+
+teamTable = {
+    'Kansas City Chiefs': 'Chiefs',
+    'Washington Commanders': 'Commanders',
+    'Green Bay Packers': 'Packers',
+    'San Francisco 49ers': '49ers',
+    'Las Vegas Raiders': 'Raiders',
+    'Baltimore Ravens': 'Ravens',
+    'Jacksonville Jaguars': 'Jaguars',
+    'L.A. Chargers': 'Chargers',
+    'Detroit Lions': 'Lions',
+    'Cincinnati Bengals': 'Bengals',
+    'Philadelphia Eagles': 'Eagles',
+    'Miami Dolphins': 'Dolphins',
+    'Buffalo Bills': 'Bills',
+    'Carolina Panthers': 'Panthers',
+    'Houston Texans': 'Texans',
+    'Dallas Cowboys': 'Cowboys',
+    'L.A. Rams': 'Rams',
+    'Tennessee Titans': 'Titans',
+    'New Orleans Saints': 'Saints',
+    'N.Y. Giants': 'Giants',
+    'Chicago Bears': 'Bears',
+    'Tampa Bay Buccaneers': 'Buccaneers',
+    'Atlanta Falcons': 'Falcons',
+    'Cleveland Browns': 'Browns',
+    'Arizona Cardinals': 'Cardinals',
+    'Denver Broncos': 'Broncos',
+    'New England Patriots': 'Patriots',
+    'Minnesota Vikings': 'Vikings',
+    'Pittsburgh Steelers': 'Steelers',
+    'Seattle Seahawks': 'Seahawks',
+    'N.Y. Jets': 'Jets',
+    'Miami Dolphins': 'Dolphins'
+}
 def fetch_copilot_data(weeknum, url, make_driver):
     
     copilot = {
@@ -117,9 +153,9 @@ def fetch_copilot_data(weeknum, url, make_driver):
                 firstSpace = winningTeam.rfind(" ")
                 secondSpace = losingTeam.rfind(" ")
                 # print('firtSpace, secondSpace: ', firstSpace, secondSpace)
-                winner = predictionString[:firstSpace]
+                winner = teamTable[predictionString[:firstSpace]]
                 winnerScore = winningTeam[firstSpace + 1:]
-                loser = losingTeam[:secondSpace]
+                loser = teamTable[losingTeam[:secondSpace]]
                 loserScore = losingTeam[secondSpace+1:]
                 # print([copilot['name'],winner, winnerScore, loser, loserScore])
                 try:

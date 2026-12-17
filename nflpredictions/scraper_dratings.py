@@ -9,6 +9,42 @@ from selenium.webdriver.support import expected_conditions as EC
 
 # Setup the Chrome WebDriver
 
+
+teamTable = {
+    'Kansas City Chiefs': 'Chiefs',
+    'Washington Commanders': 'Commanders',
+    'Green Bay Packers': 'Packers',
+    'San Francisco 49ers': '49ers',
+    'Las Vegas Raiders': 'Raiders',
+    'Baltimore Ravens': 'Ravens',
+    'Jacksonville Jaguars': 'Jaguars',
+    'Los Angeles Chargers': 'Chargers',
+    'Detroit Lions': 'Lions',
+    'Cincinnati Bengals': 'Bengals',
+    'Philadelphia Eagles': 'Eagles',
+    'Miami Dolphins': 'Dolphins',
+    'Buffalo Bills': 'Bills',
+    'Carolina Panthers': 'Panthers',
+    'Houston Texans': 'Texans',
+    'Dallas Cowboys': 'Cowboys',
+    'Los Angeles Rams': 'Rams',
+    'Tennessee Titans': 'Titans',
+    'New Orleans Saints': 'Saints',
+    'New York Giants': 'Giants',
+    'Chicago Bears': 'Bears',
+    'Tampa Bay Buccaneers': 'Buccaneers',
+    'Atlanta Falcons': 'Falcons',
+    'Cleveland Browns': 'Browns',
+    'Arizona Cardinals': 'Cardinals',
+    'Denver Broncos': 'Broncos',
+    'New England Patriots': 'Patriots',
+    'Minnesota Vikings': 'Vikings',
+    'Pittsburgh Steelers': 'Steelers',
+    'Seattle Seahawks': 'Seahawks',
+    'New York Jets': 'Jets',
+    'Miami Dolphins': 'Dolphins'
+}
+
 imageTable = {
     'Entity_1569032072644.png': 'Steelers',
     'https://images.jifo.co/21540751_1589234309546.png': 'Chiefs',
@@ -93,7 +129,9 @@ def fetch_dratings_data(weeknum, make_driver):
                     if columnIndex == 1:
                         teamSpans = column.find_elements(By.TAG_NAME, "span")
                         awayTeam = teamSpans[0].find_element(By.TAG_NAME,'a').text
+                        awayTeam = teamTable[awayTeam]
                         homeTeam = teamSpans[2].find_element(By.TAG_NAME,'a').text
+                        homeTeam = teamTable[homeTeam]
                         print(awayTeam, homeTeam)
                     else:
                         if columnIndex == 6:
