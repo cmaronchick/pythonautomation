@@ -86,7 +86,7 @@ foxsports = {
 }
 
 azc = {
-    'url': 'https://www.azcentral.com/story/sports/nfl/2026/12/07/nfl-week-14-picks-predictions-projections-game-scores-2026-season/90796378007/',
+    'url': 'https://www.azcentral.com/story/sports/nfl/2026/12/14/nfl-week-15-picks-predictions-projections-game-scores-2026-season/90796409007/',
     'name': 'Jeremy Cluff', # Jenna Ortiz', # 
     'searchTerm': 'Prediction', # cluff: 'Prediction:'
     'searchTag': 'strong',
@@ -164,7 +164,7 @@ sportsnaut = {
 }
 
 copilot = {
-    'url': 'https://www.usatoday.com/story/sports/nfl/2026/12/10/nfl-picks-predictions-week-14-ai-2026/93158657007/', 
+    'url': 'https://www.usatoday.com/story/sports/nfl/2026/12/17/nfl-picks-predictions-week-15-ai-2026/93246188007/', 
     'name': 'Copilot',
     'searchXPath': "//h3[@class='gnt_ar_b_h3']", #gnt_ar_b_h3
     'separator': ', '
@@ -172,7 +172,7 @@ copilot = {
 }
 
 usatoday = {
-    'url': 'https://e.infogram.com/c5c90131-9a2e-4e1f-b1e8-abb35d901dee?src=embed&src=404#async_embed' #hhttps://e.infogram.com/768ba76a-b830-4bcf-aff4-002dfaa7b867?src=embed#async_embedttps://e.infogram.com/ad6b49fa-d4a5-4787-b6ae-9e8592ca802a?src=embed#async_embed'
+    'url': 'https://e.infogram.com/bdc05ada-2c2d-419c-958d-4e178f3ef87e?src=embed#async_embed' #hhttps://e.infogram.com/768ba76a-b830-4bcf-aff4-002dfaa7b867?src=embed#async_embedttps://e.infogram.com/ad6b49fa-d4a5-4787-b6ae-9e8592ca802a?src=embed#async_embed'
     # https://www.usatoday.com/sports/nfl/ 
     # https://www.usatoday.com/staff/2646715001/nate-davis/
 }
