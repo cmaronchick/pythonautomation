@@ -50,7 +50,8 @@ teamTable = {
     'PIT': 'Steelers',
     'SEA': 'Seahawks',
     'NYJ': 'Jets',
-    'MIA': 'Dolphins'
+    'MIA': 'Dolphins',
+    'IND': 'Colts'
 }
 
 imageTable = {
